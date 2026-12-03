@@ -2,7 +2,7 @@
   "version": 1,
   "repository": "dieWehmut/Vorlage",
   "branch": "main",
-  "sourceCommit": "62622898faeb0cae6bb4f404cec0c5719ea3dc4a",
+  "sourceCommit": "d1708dc5b442200b7a01c88d0a47ecb1768bec6e",
   "license": {
     "spdx": "MIT",
     "path": "LICENSE",
@@ -49,8 +49,8 @@
       "sha256": "e23a6e04feaade9829cb8c0609d9860cf40681df71a5d2081acb4ea136846f28"
     },
     "src/styles/cursor/default/index.scss": {
-      "sourceSha256": "ccf6ec8cde1fdbc80e0b2cc3af7de2661fdc9dd3119184a9b458576988c27d0a",
-      "sha256": "ccf6ec8cde1fdbc80e0b2cc3af7de2661fdc9dd3119184a9b458576988c27d0a"
+      "sourceSha256": "60b281d9cd9e0f833f69a0d6df280e6f9cedddce43f5cfcf370b29055d74cd5e",
+      "sha256": "60b281d9cd9e0f833f69a0d6df280e6f9cedddce43f5cfcf370b29055d74cd5e"
     },
     "src/styles/cursor/index.scss": {
       "sourceSha256": "ad514571ca8b95cf67f086ebd7012427d99861f8cc0243407b83ab5602af0fe2",
@@ -61,8 +61,8 @@
       "sha256": "039afcd219c48886190dbc30bc65a98bb7a373b2e536f130155d097980e054fa"
     },
     "src/styles/cursor/pointer/index.scss": {
-      "sourceSha256": "24cf1c2094fc9a9d78c507017e39a64dbd169cb5a625b06e4731a5c6882182b7",
-      "sha256": "24cf1c2094fc9a9d78c507017e39a64dbd169cb5a625b06e4731a5c6882182b7"
+      "sourceSha256": "dcf0b63def5a93a2368567be98b9c0ee5845fc880798f59fc412caaf04036c42",
+      "sha256": "dcf0b63def5a93a2368567be98b9c0ee5845fc880798f59fc412caaf04036c42"
     },
     "src/styles/cursor/scrollbar/index.scss": {
       "sourceSha256": "2c4ea4cc4b52db750dfc403997650b5a57fbb3401303c0846e39b00bab1e0902",
@@ -81,8 +81,8 @@
       "sha256": "835d0f0486d320a2b76959b4e9b99cf76a60e694e93c05ae9a707c09a33ad090"
     },
     "src/styles/markdown/index.scss": {
-      "sourceSha256": "788f57e85e117ed33b397b6da53af78d91630a6aaf18c5e00b4b3895c96fc24d",
-      "sha256": "788f57e85e117ed33b397b6da53af78d91630a6aaf18c5e00b4b3895c96fc24d"
+      "sourceSha256": "9374350b6eee08f6cd5e32f70f769efc9a38a4d593d9416ff8516e4ef94bfd3d",
+      "sha256": "9374350b6eee08f6cd5e32f70f769efc9a38a4d593d9416ff8516e4ef94bfd3d"
     },
     "src/styles/pages/index.scss": {
       "sourceSha256": "c69f2c705713f7683fcbc3d8fe0b8c725dbe55e6effd503c72a4629700b1a7b4",
