@@ -2,7 +2,7 @@
   "version": 1,
   "repository": "dieWehmut/Vorlage",
   "branch": "main",
-  "sourceCommit": "d1708dc5b442200b7a01c88d0a47ecb1768bec6e",
+  "sourceCommit": "a00328004581034869d2a44f8f1141ec9a3b3c59",
   "license": {
     "spdx": "MIT",
     "path": "LICENSE",
@@ -81,8 +81,8 @@
       "sha256": "835d0f0486d320a2b76959b4e9b99cf76a60e694e93c05ae9a707c09a33ad090"
     },
     "src/styles/markdown/index.scss": {
-      "sourceSha256": "9374350b6eee08f6cd5e32f70f769efc9a38a4d593d9416ff8516e4ef94bfd3d",
-      "sha256": "9374350b6eee08f6cd5e32f70f769efc9a38a4d593d9416ff8516e4ef94bfd3d"
+      "sourceSha256": "0727e014c42e58b21fcc54c90b8ae6ff381a93952691b3935aaf3b476617fd62",
+      "sha256": "0727e014c42e58b21fcc54c90b8ae6ff381a93952691b3935aaf3b476617fd62"
     },
     "src/styles/pages/index.scss": {
       "sourceSha256": "c69f2c705713f7683fcbc3d8fe0b8c725dbe55e6effd503c72a4629700b1a7b4",
