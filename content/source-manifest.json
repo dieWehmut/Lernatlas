@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-20T05:02:15Z",
+  "generatedAt": "2026-12-19",
   "subjects": [
     {
       "id": "math",
@@ -1665,6 +1665,34 @@
       "hasSolutions": true,
       "sourceNotes": [
         "八至九年级（依据前置知识建议）"
+      ]
+    },
+    {
+      "id": "junior-0d724112598d",
+      "key": "圆与三角形-图解讲义",
+      "subjectId": "math",
+      "collectionId": "junior",
+      "title": "圆与三角形：13 张图解讲义",
+      "category": "初中数学竞赛",
+      "summary": "用 13 张配图和证明串联弦切角、圆幂、托勒密、根轴与根心、蝴蝶定理、西姆松线、弧中点与旁心、垂心反射、九点圆、欧拉线和费尔巴哈定理。PDF 首页目录可点击跳转。",
+      "tags": [
+        "初中数学竞赛",
+        "圆几何",
+        "三角形",
+        "图解讲义"
+      ],
+      "prerequisites": [
+        "圆周角定理",
+        "相似三角形",
+        "三角形的心"
+      ],
+      "difficulty": "拓展挑战",
+      "order": 61,
+      "summaryBasis": "根据讲义目录和 13 张图解的题名整理。",
+      "editorialBasis": "初中竞赛拓展分类与前置知识为编辑建议。",
+      "hasSolutions": false,
+      "sourceNotes": [
+        "图解讲义，含定理证明，不另配习题或答案。"
       ]
     },
     {
@@ -6264,6 +6292,20 @@
       }
     },
     {
+      "collectionId": "junior",
+      "originalPath": "竞赛/圆与三角形-13张图解讲义.pdf",
+      "topicId": "junior-0d724112598d",
+      "role": "notes",
+      "label": "图解讲义",
+      "pages": 14,
+      "bytes": 2015990,
+      "sha256": "8db1fee46dbad135a6fcb63b910675ddf537895b94e110da2c47785f0bf70f80",
+      "url": "materials/8db1fee46dbad135.pdf",
+      "pairedPath": null,
+      "duplicateOf": null,
+      "unpairedReason": "图解讲义已附证明，没有独立习题或答案文件。"
+    },
+    {
       "collectionId": "senior",
       "originalPath": "不动点/不动点与函数 (1).pdf",
       "topicId": "senior-67612269d23e",
@@ -9597,29 +9639,29 @@
     }
   ],
   "stats": {
-    "sourceFiles": 284,
-    "uniqueFiles": 280,
-    "topics": 143,
-    "sourcePages": 4749,
-    "pages": 4695,
-    "sourceBytes": 141140176,
-    "bytes": 139484660,
+    "sourceFiles": 285,
+    "uniqueFiles": 281,
+    "topics": 144,
+    "sourcePages": 4763,
+    "pages": 4709,
+    "sourceBytes": 143156166,
+    "bytes": 141500650,
     "duplicates": 4,
     "pairedTopics": 137,
-    "unpairedTopics": 6
+    "unpairedTopics": 7
   },
   "collectionStats": {
     "junior": {
-      "sourceFiles": 124,
-      "uniqueFiles": 120,
-      "topics": 60,
-      "sourcePages": 2056,
-      "pages": 2002,
-      "sourceBytes": 78271935,
-      "bytes": 76616419,
+      "sourceFiles": 125,
+      "uniqueFiles": 121,
+      "topics": 61,
+      "sourcePages": 2070,
+      "pages": 2016,
+      "sourceBytes": 80287925,
+      "bytes": 78632409,
       "duplicates": 4,
       "pairedTopics": 60,
-      "unpairedTopics": 0
+      "unpairedTopics": 1
     },
     "senior": {
       "sourceFiles": 68,
