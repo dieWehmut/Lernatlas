@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-21",
   "subjects": [
     {
       "id": "math",
@@ -2706,6 +2706,73 @@
           "pages": 14,
           "bytes": 2015990,
           "sha256": "8db1fee46dbad135a6fcb63b910675ddf537895b94e110da2c47785f0bf70f80"
+        }
+      ]
+    },
+    {
+      "id": "junior-9aadc5acf6d9",
+      "subjectId": "math",
+      "collectionId": "junior",
+      "title": "平面几何-三角形的相关定理",
+      "category": "初中数学竞赛",
+      "summary": "用 10 张图解梳理塞瓦定理、梅涅劳斯定理、斯图尔特定理、中线定理、外森比克不等式、燕尾定理、内外角平分线定理及欧拉公式与不等式。含可跳转目录。",
+      "tags": [
+        "初中数学竞赛",
+        "平面几何",
+        "三角形",
+        "图解讲义"
+      ],
+      "prerequisites": [
+        "相似三角形",
+        "角平分线",
+        "勾股定理"
+      ],
+      "difficulty": "拓展挑战",
+      "order": 62,
+      "documents": [
+        {
+          "id": "doc-3262467d888badea",
+          "role": "notes",
+          "label": "图解讲义",
+          "filename": "平面几何-三角形的相关定理.pdf",
+          "originalPath": "竞赛/平面几何-三角形的相关定理.pdf",
+          "url": "materials/3262467d888badea.pdf",
+          "pages": 11,
+          "bytes": 1175526,
+          "sha256": "3262467d888badeac432a32db7cf7d770b6402f72f6700ef32ef9bc0787a4c23"
+        }
+      ]
+    },
+    {
+      "id": "junior-bcf60f430537",
+      "subjectId": "math",
+      "collectionId": "junior",
+      "title": "三角函数-相关公式与定理",
+      "category": "初中数学竞赛",
+      "summary": "用 9 张图解梳理三角函数基本关系、诱导公式、和差角、倍角、半角、辅助角、三角形内恒等式以及正余弦定理与面积。另含和差化积与积化和差选学。含可跳转目录。",
+      "tags": [
+        "初中数学竞赛",
+        "三角函数",
+        "三角恒等式",
+        "图解讲义"
+      ],
+      "prerequisites": [
+        "锐角三角比",
+        "勾股定理"
+      ],
+      "difficulty": "拓展挑战",
+      "order": 63,
+      "documents": [
+        {
+          "id": "doc-6b667197e2f82438",
+          "role": "notes",
+          "label": "图解讲义",
+          "filename": "三角函数-相关公式与定理.pdf",
+          "originalPath": "竞赛/三角函数-相关公式与定理.pdf",
+          "url": "materials/6b667197e2f82438.pdf",
+          "pages": 10,
+          "bytes": 1277022,
+          "sha256": "6b667197e2f82438102d71a4abcaa05cb17533d2f8d7d2e6d617a5d5f97ed617"
         }
       ]
     },
@@ -6543,10 +6610,10 @@
     }
   ],
   "stats": {
-    "sourceFiles": 285,
-    "uniqueFiles": 281,
-    "topics": 144,
-    "pages": 4709,
-    "bytes": 141500650
+    "sourceFiles": 287,
+    "uniqueFiles": 283,
+    "topics": 146,
+    "pages": 4730,
+    "bytes": 143953198
   }
 }
