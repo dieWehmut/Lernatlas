@@ -98,6 +98,16 @@ export const errata: SourceErratum[] = [
     correction: '原题限定 1≤i≤j≤n，商为 aⱼ/aᵢ。后续讲解中不能交换为 aᵢ/aⱼ，也不能用另一组有序对满足条件来替代当前有序对的验证。',
     evidence: '已逐项核对题目定义与讲解使用的指标范围；有序对方向和“任意”的量词都须保留。',
   },
+  {
+    id: 'junior-probability-drawing-and-marginals',
+    title: '概率论专项练习第 32、34 题补充',
+    sources: [
+      { filename: '概率论-图解与典型计算.pdf', page: 24 },
+      { filename: '概率论-图解与典型计算.pdf', page: 26 },
+    ],
+    correction: '第 32 题参考答案 5/7 对应不放回抽样；若每次放回并重新随机抽取，概率为 3×(5/8)²×(3/8)+(5/8)³=175/256。第 34 题两个边缘分布应完整列出：P(X=0)=P(X=1)=0.5，P(Y=0)=0.3、P(Y=1)=0.7；条件概率 0.6 正确。',
+    evidence: '根据题干与参考答案核对，不放回用组合计数，放回用二项分布；联合表分别按行、列求和。',
+  },
 ]
 
 export function getTopicErrata(topic: Topic): SourceErratum[] {

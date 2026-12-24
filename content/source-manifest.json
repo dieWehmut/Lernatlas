@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-24",
   "subjects": [
     {
       "id": "math",
@@ -3986,6 +3986,90 @@
       "hasSolutions": true,
       "relatedIds": [
         "competition-e9468830478a"
+      ]
+    },
+    {
+      "id": "junior-cb7993f77c41",
+      "key": "排列组合-图解与典型计算",
+      "subjectId": "math",
+      "collectionId": "junior",
+      "title": "排列组合-图解与典型计算",
+      "category": "初中数学竞赛",
+      "summary": "区分分类加法与分步乘法，掌握排列、组合、二项式定理、捆绑插空、隔板、容斥、圆排列、染色及几何计数。含专项练习、参考答案与解题提示。",
+      "tags": [
+        "初中数学竞赛",
+        "排列组合",
+        "计数原理",
+        "二项式定理",
+        "图解讲义"
+      ],
+      "prerequisites": [
+        "整数与乘方",
+        "分类讨论"
+      ],
+      "difficulty": "拓展挑战",
+      "order": 64,
+      "summaryBasis": "根据讲义目录、图解、典型计算与练习答案整理。",
+      "editorialBasis": "初中竞赛拓展分类与前置知识为编辑建议。",
+      "hasSolutions": false,
+      "sourceNotes": [
+        "图解讲义含原理推导、典型计算、专项练习与参考答案，不另配答案文件。"
+      ]
+    },
+    {
+      "id": "junior-e332aa551899",
+      "key": "概率论-图解与典型计算",
+      "subjectId": "math",
+      "collectionId": "junior",
+      "title": "概率论-图解与典型计算",
+      "category": "初中数学竞赛",
+      "summary": "从随机试验、事件和古典概型出发，拓展事件运算、条件概率、独立性、贝叶斯公式、随机变量及常见分布、期望与方差。含综合计算、专项练习与参考答案。",
+      "tags": [
+        "初中数学竞赛",
+        "概率论",
+        "条件概率",
+        "随机变量",
+        "图解讲义"
+      ],
+      "prerequisites": [
+        "分数与比例",
+        "排列组合"
+      ],
+      "difficulty": "拓展挑战",
+      "order": 65,
+      "summaryBasis": "根据讲义目录、图解、典型计算与练习答案整理。",
+      "editorialBasis": "初中竞赛拓展分类与前置知识为编辑建议。",
+      "hasSolutions": false,
+      "sourceNotes": [
+        "图解讲义含原理推导、典型计算、专项练习与参考答案，不另配答案文件。"
+      ]
+    },
+    {
+      "id": "junior-68f998bc1751",
+      "key": "统计与数据分析-图解与计算",
+      "subjectId": "math",
+      "collectionId": "junior",
+      "title": "统计与数据分析-图解与计算",
+      "category": "初中数学竞赛",
+      "summary": "围绕抽样、频数频率、直方图、平均数、中位数、众数、方差与标准差，拓展箱线图和散点图；含统计综合计算、专项练习与参考答案。",
+      "tags": [
+        "初中数学竞赛",
+        "统计与数据分析",
+        "统计图表",
+        "方差",
+        "图解讲义"
+      ],
+      "prerequisites": [
+        "分数与比例",
+        "平均数基本计算"
+      ],
+      "difficulty": "方法提升",
+      "order": 66,
+      "summaryBasis": "根据讲义目录、图解、典型计算与练习答案整理。",
+      "editorialBasis": "初中竞赛拓展分类与前置知识为编辑建议。",
+      "hasSolutions": false,
+      "sourceNotes": [
+        "图解讲义含原理推导、典型计算、专项练习与参考答案，不另配答案文件。"
       ]
     }
   ],
@@ -9719,32 +9803,74 @@
         "answerMarkers": 6,
         "pairedAnswerMarkers": 0
       }
+    },
+    {
+      "collectionId": "junior",
+      "originalPath": "竞赛/排列组合-图解与典型计算.pdf",
+      "topicId": "junior-cb7993f77c41",
+      "role": "notes",
+      "label": "图解讲义",
+      "pages": 15,
+      "bytes": 169004,
+      "sha256": "ad571e0972e1c4746d84d4903a65c653b1086d243400457ba94315bb1e19ce0c",
+      "url": "materials/ad571e0972e1c474.pdf",
+      "pairedPath": null,
+      "duplicateOf": null,
+      "unpairedReason": "图解讲义含练习及参考答案，没有独立习题或答案文件。"
+    },
+    {
+      "collectionId": "junior",
+      "originalPath": "竞赛/概率论-图解与典型计算.pdf",
+      "topicId": "junior-e332aa551899",
+      "role": "notes",
+      "label": "图解讲义",
+      "pages": 26,
+      "bytes": 298505,
+      "sha256": "3c0ced8e51669afb02e21a5bbf2b196ba5bed9ea8c9ed638497fb8ac79e32370",
+      "url": "materials/3c0ced8e51669afb.pdf",
+      "pairedPath": null,
+      "duplicateOf": null,
+      "unpairedReason": "图解讲义含练习及参考答案，没有独立习题或答案文件。"
+    },
+    {
+      "collectionId": "junior",
+      "originalPath": "竞赛/统计与数据分析-图解与计算.pdf",
+      "topicId": "junior-68f998bc1751",
+      "role": "notes",
+      "label": "图解讲义",
+      "pages": 14,
+      "bytes": 61784,
+      "sha256": "9c4252ef6b4ab4a7177aa2516fb861a4b765a95ddc74463f152753ae04306c2c",
+      "url": "materials/9c4252ef6b4ab4a7.pdf",
+      "pairedPath": null,
+      "duplicateOf": null,
+      "unpairedReason": "图解讲义含练习及参考答案，没有独立习题或答案文件。"
     }
   ],
   "stats": {
-    "sourceFiles": 287,
-    "uniqueFiles": 283,
-    "topics": 146,
-    "sourcePages": 4784,
-    "pages": 4730,
-    "sourceBytes": 145608714,
-    "bytes": 143953198,
+    "sourceFiles": 290,
+    "uniqueFiles": 286,
+    "topics": 149,
+    "sourcePages": 4839,
+    "pages": 4785,
+    "sourceBytes": 146138007,
+    "bytes": 144482491,
     "duplicates": 4,
     "pairedTopics": 137,
-    "unpairedTopics": 9
+    "unpairedTopics": 12
   },
   "collectionStats": {
     "junior": {
-      "sourceFiles": 127,
-      "uniqueFiles": 123,
-      "topics": 63,
-      "sourcePages": 2091,
-      "pages": 2037,
-      "sourceBytes": 82740473,
-      "bytes": 81084957,
+      "sourceFiles": 130,
+      "uniqueFiles": 126,
+      "topics": 66,
+      "sourcePages": 2146,
+      "pages": 2092,
+      "sourceBytes": 83269766,
+      "bytes": 81614250,
       "duplicates": 4,
       "pairedTopics": 60,
-      "unpairedTopics": 3
+      "unpairedTopics": 6
     },
     "senior": {
       "sourceFiles": 68,
